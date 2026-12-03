@@ -1,4 +1,18 @@
 {
  "about": "RimRunnerMaine 2026-27 finals ledger, written by scripts/update_scores.py. Keyed by MaxPreps contest id. homeMp/awayMp are MaxPreps team ids. state: applied | unlisted (one team not in our list; counts for records only) | pending (final between listed teams with no scheduled game yet; awaiting team-page check) | ignored.",
- "finals": {}
+ "finals": {
+  "1364994a-4e3b-468d-b984-bf04b36a9e13": {
+   "awayMp": "32550fc4-1fd9-4edf-82a3-c8b89b9a2fd5",
+   "awayScore": 30,
+   "date": "2026-12-01",
+   "forfeit": false,
+   "gameId": "me26-0002",
+   "homeMp": "2e0288d3-27e3-4316-bc67-8417db5e6d20",
+   "homeScore": 45,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  }
+ }
 }
